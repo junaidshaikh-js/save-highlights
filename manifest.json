@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Highlight Saver",
+  "version": "1.0.0",
+  "description": "Select text on any page to save highlights and view them from the toolbar popup.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://api.openai.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Highlight Saver"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
